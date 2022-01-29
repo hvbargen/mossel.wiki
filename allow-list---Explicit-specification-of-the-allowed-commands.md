@@ -58,6 +58,12 @@ The `executable` type means that the command is implemented as an executable pro
 
 See [command-type/executable](command-type/executable) for an explanation how to write such scripts.
 
+### alias
+
+An alias/synonym for another command.
+
+See [command-type/alias](command-type/alias) for an explanation how to define aliases.
+
 ## Example
 
 TODO: Show an example.
