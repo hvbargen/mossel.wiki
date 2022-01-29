@@ -11,8 +11,7 @@
 * Scripts and every text is expected to be UTF-8 encoded.
 * The `\` character has no special meaning.
 * Variables used in a script are local - use the `export` command to export the variables to the caller.
-
-TODO
+* The scope of `if` statements etc is defined by indentation (like in Python). Tabs are not allowed.
 
 
 
