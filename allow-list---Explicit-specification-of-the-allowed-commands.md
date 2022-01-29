@@ -30,7 +30,7 @@ The type specifies how a command is implemented.
 
 The `builtin` type means that the command is a part of mossel itself.
 
-See [builtin](builtin) for a list of the supported builtin commands.
+See [builtin-commands](builtin-commands) for a list of the supported builtin commands.
 
 ### mosh
 
